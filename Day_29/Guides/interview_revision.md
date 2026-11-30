@@ -1,0 +1,11 @@
+# Interview revision
+- struct vs class: value vs reference semantics.
+- optional: represents value or nil; unwrap with if let or guard let.
+- ARC: manages class instance lifetime; weak captures can prevent reference cycles.
+- @State vs @Binding: state ownership vs access to another source of truth.
+- ObservableObject vs @Observable: Combine publication vs Observation property tracking.
+- MVVM: separate UI, data and presentation logic; repositories/services handle external data.
+- async/await: suspend and resume asynchronous tasks; main actor isolates UI-facing state.
+- Codable: encode/decode models; URLSession handles HTTP; validate response codes.
+- SwiftData vs UserDefaults vs Keychain: structured records, preferences, sensitive tokens.
+- Unit vs UI tests: logic vs workflows; use an in-memory store for isolated data tests.
